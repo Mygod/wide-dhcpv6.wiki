@@ -6,7 +6,10 @@ Yes, developer mode required.
 
 Easy way: Download binary from [Releases](https://github.com/Mygod/wide-dhcpv6/releases) and extract them to `/bin` (or probably `/sbin`, I haven't tried). Get the one depending on your CPU architecture AND Chrome OS version (you might be using 32-bit on aarch64).
 
-Hard way: Clone this repo and run `docker run -it --rm -v `pwd`:/work jam7/cross-armv7:v1.8 /bin/bash /work/work-armv7.sh`. (or change to `armv8`, or make your own script based on [these scripts](https://github.com/jam7/chrome-cross))
+Hard way: Clone this repo and run: (or change to `armv8`, or make your own script based on [these scripts](https://github.com/jam7/chrome-cross))
+```bash
+docker run -it --rm -v `pwd`:/work jam7/cross-armv7:v1.8 /bin/bash /work/work-armv7.sh
+```
 
 Either way, don't forget to `chmod a+x`.
 
