@@ -32,3 +32,7 @@ Go to your shell and run:
 sudo ip6tables -A INPUT -m state --state NEW -m udp -p udp --dport 546 -d fe80::/64 -j ACCEPT
 sudo dhcp6c -c ~/dhcp6c.conf -Df mlan0
 ```
+
+# FAQ
+
+No, you can't use it for Android subsystem since not even native IPv6 (SLAAC) is supported.
